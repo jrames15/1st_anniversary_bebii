@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Happy 1st Anniversary ❤️
 
-## Getting Started
+A premium, interactive anniversary website — an emotional journey built with love.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+cd anniversary-site
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customize Your Gift
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Photos (Memories)
 
-## Learn More
+Edit `src/data/memories.ts` — replace the `src` URLs with your own photos:
 
-To learn more about Next.js, take a look at the following resources:
+1. Add photos to `public/photos/` (e.g. `public/photos/us-1.jpg`)
+2. Update each memory entry: `src: "/photos/us-1.jpg"`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Love Letter
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit `src/data/letter.ts` — change the letter text and signature to your own words.
 
-## Deploy on Vercel
+### Songs (Flower Garden)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Edit `src/data/songs.ts` — update titles, Spotify links, and flower positions.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Background Music
+
+Edit the `playlist` array in `src/components/anniversary/MusicPlayer.tsx`:
+
+1. Add MP3 files to `public/audio/`
+2. Set `src: "/audio/your-song.mp3"`
+
+Music only starts after user interaction (tap play or fill hearts).
+
+## Deploy
+
+```bash
+npm run build
+npm start
+```
+
+Deploy to [Vercel](https://vercel.com) for free — connect your Git repo and deploy.
+
+## Tech Stack
+
+- Next.js 16 · React 19 · TypeScript
+- Tailwind CSS 4
+- Framer Motion · GSAP · Lenis
+- Howler.js · React Photo View
+
+Made with love for Bebii 💕
